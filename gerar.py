@@ -19,6 +19,7 @@ gabriel = area('gabriel', 'Gabriel Quintanilha · Mentoria Expert em Tributário
      l('Formatos de vídeo', 'Os modelos escolhidos e as regras para gravar', F+'1MJVy_WENXYcOixuCU7Bo00SPVcftZD2P/view'),
      l('Referências de Instagram', 'Perfis analisados e o que aproveitar de cada um', F+'1pT_GaYEVoyDmdfCnQgV28OnkG55EddxZ/view')),
  sec('Tráfego pago', l('Qual arte usar e quando', 'Leia antes de subir: destinos, datas e o que pausar', F+'1tF0k9_TbK6v0NCw6wSTabsbXVXiSG1qA/view'),
+     l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação · vale para todos os clientes', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
      l('Criativos · Final de ano', '10 peças em feed e stories · no ar até 31/12', D+'10MeXujC0pphRyRme3YgqQ0LuR3l12E95'),
      l('Criativos · Início de ano', '10 peças em feed e stories · de 01/01 a 31/01', D+'1HV2VybaCctg-HqbSldRPTrkXqq5pPMyi'),
      l('Copies dos criativos', 'Os textos das 20 peças, com o destino de cada uma', F+'1gBpdWfW1q_VWuyzRgzYgLLDomOYYzCQK/view'),
@@ -29,7 +30,8 @@ adv = area('advventure', 'Advventure · Contabilidade para advogados',
      l('Prompt de mudança de página', 'O que colar no Claude e quais acessos pedir', F+'1sWOlF7Nt1IT_M2jfmZ9242sdN31tYSYv/view')),
  sec('Página', l('Página no ar', 'Será atualizada · não usar em anúncio novo ainda', 'https://expertemtributario.com.br/black-advventure/'),
      l('Cópia da página', 'Versão que estava no ar em 09/12/2026', F+'1cnYzL_6HD_2DIq50lVcjey3v0-_SCjyP/view')),
- sec('Social media e tráfego', l('Roteiros e criativos', 'Entram depois que os do Gabriel forem concluídos')))
+ sec('Social media e tráfego', l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
+     l('Roteiros e criativos', 'Entram depois que os do Gabriel forem concluídos')))
 raf = area('rafael', 'Rafael Mendonça', 'Em preparação. Entra depois do Gabriel e da Advventure.', sec('Materiais', l('Página, roteiros e criativos', 'Em preparação')))
 M = open('../bf2026-links/index.html', encoding='utf-8').read(); css = re.search(r'<style>.*?</style>', M, re.S)[0].replace('grid-template-columns:1fr 1fr;', 'grid-template-columns:repeat(3,1fr);') if os.path.exists('../bf2026-links/index.html') else re.search(r'<style>.*?</style>', open('index.html', encoding='utf-8').read(), re.S)[0]
 open('index.html', 'w', encoding='utf-8', newline='\n').write('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="robots" content="noindex,nofollow"><title>Transição · Pier Marketing</title>\n' + css +
