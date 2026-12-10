@@ -28,14 +28,15 @@ gabriel = area('gabriel', 'Gabriel Quintanilha · Mentoria Expert em Tributário
      l('Copies dos criativos', 'Os textos das 20 peças, com o destino de cada uma', F+'1gBpdWfW1q_VWuyzRgzYgLLDomOYYzCQK/view'),
      l('Roteiros de vídeo para anúncios', '4 para a página e 4 para o WhatsApp, com as legendas', F+'1NIeeO6TQLzldpmAtE4vUHRbLdqGCUvRn/view')))
 adv = area('advventure', 'Advventure · Contabilidade para advogados',
- 'Em preparação. A página no ar ainda fala em Black Friday e será atualizada para a promoção de final e de início de ano, até 31/01.',
+ 'Em preparação. A página já está com a promoção de final de ano e troca sozinha para início de ano em 01/01. A promoção vai até 31/01.',
  sec('Comece por aqui', l('Pasta completa da Advventure', 'Pastas numeradas, no mesmo modelo do Gabriel', D+'1ivEFNwZm5dg0_PK4XkjSgxcLPwTWK5KQ'),
      l('Prompt de mudança de página', 'O que colar no Claude e quais acessos pedir', F+'1sWOlF7Nt1IT_M2jfmZ9242sdN31tYSYv/view')),
- sec('Página', l('Página no ar', 'Será atualizada · não usar em anúncio novo ainda', 'https://expertemtributario.com.br/black-advventure/'),
-     l('Cópia da página', 'Versão que estava no ar em 09/12/2026', F+'1cnYzL_6HD_2DIq50lVcjey3v0-_SCjyP/view')),
+ sec('Página', l('Página no ar', 'expertemtributario.com.br/advventure', 'https://expertemtributario.com.br/advventure/'),
+     l('Arquivos da página', 'Zip V2 para editar e subir na Hostinger', F+'1Jcly_0JT_w-zyhVuW75g59xBNhBMRbMS/view'),
+     l('Cópia da página antiga', 'Black Friday, versão que estava no ar em 09/12/2026', F+'1cnYzL_6HD_2DIq50lVcjey3v0-_SCjyP/view')),
  sec('Social media e tráfego', l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
      l('Copies dos criativos', '20 textos, com 15% na abertura e primeiro mês grátis na migração', F+'1EXYX56X2g7v5kw55E9aZEo4mju_5HOQR/view'),
-     l('Artes dos criativos', 'Amostras em aprovação. Ainda não publicar'),
+     l('Artes dos criativos', '20 peças em feed e stories, em aprovação. Ainda não publicar', D+'1HyiNkn3TngiMiUZvPMqM_HfkkFegp827'),
      l('Roteiros de feed e de anúncio', 'Escritos, em aprovação. Ainda não gravar')))
 raf = area('rafael', 'Rafael Mendonça', 'Em preparação. Entra depois do Gabriel e da Advventure.', sec('Materiais', l('Página, roteiros e criativos', 'Em preparação')))
 M = open('../bf2026-links/index.html', encoding='utf-8').read(); css = re.search(r'<style>.*?</style>', M, re.S)[0].replace('grid-template-columns:1fr 1fr;', 'grid-template-columns:repeat(3,1fr);') if os.path.exists('../bf2026-links/index.html') else re.search(r'<style>.*?</style>', open('index.html', encoding='utf-8').read(), re.S)[0]
