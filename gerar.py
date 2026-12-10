@@ -34,7 +34,9 @@ adv = area('advventure', 'Advventure · Contabilidade para advogados',
  sec('Página', l('Página no ar', 'Será atualizada · não usar em anúncio novo ainda', 'https://expertemtributario.com.br/black-advventure/'),
      l('Cópia da página', 'Versão que estava no ar em 09/12/2026', F+'1cnYzL_6HD_2DIq50lVcjey3v0-_SCjyP/view')),
  sec('Social media e tráfego', l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
-     l('Roteiros e criativos', 'Entram depois que os do Gabriel forem concluídos')))
+     l('Copies dos criativos', 'Aprovadas pela Amanda. São 20 textos, de final e de início de ano', F+'10gWtflW7ngWx-HtHyhoatPgAS9_00ihi/view'),
+     l('Artes dos criativos', 'Amostras em aprovação. Ainda não publicar'),
+     l('Roteiros', 'Entram depois dos criativos')))
 raf = area('rafael', 'Rafael Mendonça', 'Em preparação. Entra depois do Gabriel e da Advventure.', sec('Materiais', l('Página, roteiros e criativos', 'Em preparação')))
 M = open('../bf2026-links/index.html', encoding='utf-8').read(); css = re.search(r'<style>.*?</style>', M, re.S)[0].replace('grid-template-columns:1fr 1fr;', 'grid-template-columns:repeat(3,1fr);') if os.path.exists('../bf2026-links/index.html') else re.search(r'<style>.*?</style>', open('index.html', encoding='utf-8').read(), re.S)[0]
 open('index.html', 'w', encoding='utf-8', newline='\n').write('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="robots" content="noindex,nofollow"><title>Transição · Pier Marketing</title>\n' + css +
