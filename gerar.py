@@ -18,10 +18,11 @@ gabriel = area('gabriel', 'Gabriel Quintanilha · Mentoria Expert em Tributário
  sec('Social media', l('Roteiros de vídeo para o feed', '10 vídeos curtos, calendário de 4 semanas e lacunas marcadas', F+'1XKYcjaiJKzouKv9l-5vfeLRcIoby6QQf/view'),
      l('Formatos de vídeo', 'Os modelos escolhidos e as regras para gravar', F+'1MJVy_WENXYcOixuCU7Bo00SPVcftZD2P/view'),
      l('Referências de Instagram', 'Perfis analisados e o que aproveitar de cada um', F+'1pT_GaYEVoyDmdfCnQgV28OnkG55EddxZ/view')),
- sec('Tráfego pago', l('Roteiros de vídeo para anúncios', '4 para a página e 4 para o WhatsApp, com as legendas', F+'1NIeeO6TQLzldpmAtE4vUHRbLdqGCUvRn/view'),
-     l('Copies dos criativos estáticos', '20 peças: 10 de final de ano e 10 de início de ano · em aprovação', F+'1gBpdWfW1q_VWuyzRgzYgLLDomOYYzCQK/view'),
-     l('Amostras das artes', 'Feed e stories · em aprovação, não subir ainda', D+'1SOWH5iZGpQSZRXWRkDpP_ZxTNDvBx5ER'),
-     l('Pasta de criativos', 'As artes finais entram aqui depois da aprovação', D+'1KQfxayowmhSCflPKeS0VDUQGiP8aDHyg')))
+ sec('Tráfego pago', l('Qual arte usar e quando', 'Leia antes de subir: destinos, datas e o que pausar', F+'1tF0k9_TbK6v0NCw6wSTabsbXVXiSG1qA/view'),
+     l('Criativos · Final de ano', '10 peças em feed e stories · no ar até 31/12', D+'10MeXujC0pphRyRme3YgqQ0LuR3l12E95'),
+     l('Criativos · Início de ano', '10 peças em feed e stories · de 01/01 a 31/01', D+'1HV2VybaCctg-HqbSldRPTrkXqq5pPMyi'),
+     l('Copies dos criativos', 'Os textos das 20 peças, com o destino de cada uma', F+'1gBpdWfW1q_VWuyzRgzYgLLDomOYYzCQK/view'),
+     l('Roteiros de vídeo para anúncios', '4 para a página e 4 para o WhatsApp, com as legendas', F+'1NIeeO6TQLzldpmAtE4vUHRbLdqGCUvRn/view')))
 adv = area('advventure', 'Advventure · Contabilidade para advogados',
  'Em preparação. A página no ar ainda fala em Black Friday e será atualizada para a promoção de final e de início de ano, até 31/01.',
  sec('Comece por aqui', l('Pasta completa da Advventure', 'Pastas numeradas, no mesmo modelo do Gabriel', D+'1ivEFNwZm5dg0_PK4XkjSgxcLPwTWK5KQ'),
