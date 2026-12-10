@@ -36,7 +36,7 @@ adv = area('advventure', 'Advventure · Contabilidade para advogados',
  sec('Social media e tráfego', l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
      l('Copies dos criativos', 'Aprovadas pela Amanda. São 20 textos, de final e de início de ano', F+'10gWtflW7ngWx-HtHyhoatPgAS9_00ihi/view'),
      l('Artes dos criativos', 'Amostras em aprovação. Ainda não publicar'),
-     l('Roteiros', 'Entram depois dos criativos')))
+     l('Roteiros de feed e de anúncio', 'Escritos, em aprovação. Ainda não gravar')))
 raf = area('rafael', 'Rafael Mendonça', 'Em preparação. Entra depois do Gabriel e da Advventure.', sec('Materiais', l('Página, roteiros e criativos', 'Em preparação')))
 M = open('../bf2026-links/index.html', encoding='utf-8').read(); css = re.search(r'<style>.*?</style>', M, re.S)[0].replace('grid-template-columns:1fr 1fr;', 'grid-template-columns:repeat(3,1fr);') if os.path.exists('../bf2026-links/index.html') else re.search(r'<style>.*?</style>', open('index.html', encoding='utf-8').read(), re.S)[0]
 open('index.html', 'w', encoding='utf-8', newline='\n').write('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="robots" content="noindex,nofollow"><title>Transição · Pier Marketing</title>\n' + css +
