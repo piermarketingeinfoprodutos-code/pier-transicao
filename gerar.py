@@ -34,7 +34,7 @@ adv = area('advventure', 'Advventure · Contabilidade para advogados',
  sec('Página', l('Página no ar', 'Será atualizada · não usar em anúncio novo ainda', 'https://expertemtributario.com.br/black-advventure/'),
      l('Cópia da página', 'Versão que estava no ar em 09/12/2026', F+'1cnYzL_6HD_2DIq50lVcjey3v0-_SCjyP/view')),
  sec('Social media e tráfego', l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
-     l('Copies dos criativos', 'Aprovadas pela Amanda. São 20 textos, de final e de início de ano', F+'10gWtflW7ngWx-HtHyhoatPgAS9_00ihi/view'),
+     l('Copies dos criativos', '20 textos, com 15% na abertura e primeiro mês grátis na migração', F+'1EXYX56X2g7v5kw55E9aZEo4mju_5HOQR/view'),
      l('Artes dos criativos', 'Amostras em aprovação. Ainda não publicar'),
      l('Roteiros de feed e de anúncio', 'Escritos, em aprovação. Ainda não gravar')))
 raf = area('rafael', 'Rafael Mendonça', 'Em preparação. Entra depois do Gabriel e da Advventure.', sec('Materiais', l('Página, roteiros e criativos', 'Em preparação')))
