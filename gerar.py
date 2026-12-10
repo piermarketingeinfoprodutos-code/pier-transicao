@@ -9,7 +9,9 @@ def sec(t, *ls): return f'<section><h3>{t}</h3>' + ''.join(ls) + '</section>'
 def area(i, t, intro, *ss): return f'<h2 id="{i}">{t}</h2><div class="intro">{intro}</div><div class="g">' + ''.join(ss) + '</div>'
 gabriel = area('gabriel', 'Gabriel Quintanilha · Mentoria Expert em Tributário',
  'O que vende: a Mentoria Expert em Tributário. Preço, parcela e tempo de acesso só o consultor informa. Datas que mudam: <ul><li>Até 31/12: condições de final de ano</li><li>De 01/01 a 31/01: condições de início de ano</li><li>A partir de 01/02: inscrições abertas, sem falar em condição</li></ul>A página troca esses textos sozinha. Os criativos e anúncios precisam ser trocados por quem cuida do tráfego.',
- sec('Comece por aqui', l('Pasta completa do Gabriel', 'Tudo separado em pastas numeradas', D+'1jcTunJcueSMZ1BJ6nIib9hZc4ixztiAR'),
+ sec('Comece por aqui', l('Orientação para quem assume', 'Leia primeiro: o que está pronto, datas, acessos e pendências', F+'1GvcRYMQdfLOXL_QqJ6MqVbAopJWjaMSA/view'),
+     l('Prompt geral de passagem', 'Cole no Claude para criar roteiros, anúncios, artes e legendas', F+'1wVAhcasC9blZ-JqZpYC8m-pjMHzeI5Ge/view'),
+     l('Pasta completa do Gabriel', 'Tudo separado em pastas numeradas', D+'1jcTunJcueSMZ1BJ6nIib9hZc4ixztiAR'),
      l('Prompt de mudança de página', 'O que colar no Claude e quais acessos pedir', F+'1pR3aHFUMaF4411Xl6-VO2KZ0Wpz0yr60/view')),
  sec('Página da mentoria', l('Página no ar', 'expertemtributario.com.br/mentoria', 'https://expertemtributario.com.br/mentoria/'),
      l('WhatsApp do consultor', '+55 21 97687-2298', 'https://wa.me/5521976872298'),
@@ -22,6 +24,7 @@ gabriel = area('gabriel', 'Gabriel Quintanilha · Mentoria Expert em Tributário
      l('Guia de criativos Meta Ads', 'Medidas, áreas seguras e exportação · vale para todos os clientes', F+'1FRJVQGm7TR0j9jmxsiLzC7i-iqlho7A1/view'),
      l('Criativos · Final de ano', '10 peças em feed e stories · no ar até 31/12', D+'10MeXujC0pphRyRme3YgqQ0LuR3l12E95'),
      l('Criativos · Início de ano', '10 peças em feed e stories · de 01/01 a 31/01', D+'1HV2VybaCctg-HqbSldRPTrkXqq5pPMyi'),
+     l('Fotos do Gabriel', 'Fotos profissionais para novas artes', D+'1liw4mcH-JZ4RlRRxZ7PGmWTNwxjW4xJI'),
      l('Copies dos criativos', 'Os textos das 20 peças, com o destino de cada uma', F+'1gBpdWfW1q_VWuyzRgzYgLLDomOYYzCQK/view'),
      l('Roteiros de vídeo para anúncios', '4 para a página e 4 para o WhatsApp, com as legendas', F+'1NIeeO6TQLzldpmAtE4vUHRbLdqGCUvRn/view')))
 adv = area('advventure', 'Advventure · Contabilidade para advogados',
